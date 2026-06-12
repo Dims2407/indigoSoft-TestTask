@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "npm: install",
+      "type": "shell",
+      "command": "npm install",
+      "group": "build",
+      "presentation": { "reveal": "always" }
+    },
+    {
+      "label": "Playwright: install browsers",
+      "type": "shell",
+      "command": "npm run playwright:install",
+      "presentation": { "reveal": "always" }
+    },
+    {
+      "label": "Playwright: run tests",
+      "type": "shell",
+      "command": "npx playwright test",
+      "presentation": { "reveal": "always" },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Playwright: open UI",
+      "type": "shell",
+      "command": "npx playwright test --ui",
+      "presentation": { "reveal": "always" }
+    }
+  ]
+}
